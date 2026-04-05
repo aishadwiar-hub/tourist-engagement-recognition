@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/aishadwi/Documents/College 2/Visi Komputer Tingkat Lanjut/yolov12/scripts/extract_yolo_features.py", line 16, in <module>
+    mp_face_mesh = mp.solutions.face_mesh
+AttributeError: module 'mediapipe' has no attribute 'solutions'

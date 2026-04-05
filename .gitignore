@@ -1,1 +1,13 @@
 *__pycache__/
+
+# Model weights & large datasets
+*.pt
+*.pth
+*.mp4
+*.avi
+*.npy
+DAiSEE/
+dataset/
+runs/
+eval_results_temp.txt
+.DS_Store
