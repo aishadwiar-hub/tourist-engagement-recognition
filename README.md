@@ -1,6 +1,6 @@
 # Hybrid Spatio-Temporal Framework for Real-Time Tourist Engagement Recognition
 
-![Project Status](https://img.shields.io/badge/Status-Completed-success)
+![Project Status](https://img.shields.io/badge/Status-ompleted-success)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Supported-orange)
 ![YOLOv12](https://img.shields.io/badge/YOLO-v12-yellow)
